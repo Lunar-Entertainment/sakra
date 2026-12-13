@@ -12,9 +12,9 @@ android {
   defaultConfig {
     applicationId = "com.lunar.sakra"
     minSdk = 24
-    targetSdk = 35
-    versionCode = 1
-    versionName = "1.0.0"
+    targetSdk = 36
+    versionCode = 2
+    versionName = "1.0.1"
   }
 
   val keystorePropsFile = rootProject.file("keystore.properties")
@@ -36,9 +36,13 @@ android {
 
   buildTypes {
     release {
-      isMinifyEnabled = false
+      isMinifyEnabled = true
+      isShrinkResources = true
       signingConfig = signingConfigs.findByName("release")
       proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
+      ndk {
+        debugSymbolLevel = "SYMBOL_TABLE"
+      }
     }
   }
   compileOptions {
