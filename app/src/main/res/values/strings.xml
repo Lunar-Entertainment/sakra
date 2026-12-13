@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Sakra</string>
+    <!-- Replace with your 12-digit Google Play Console Games Services App ID for live cloud Play Games auth -->
+    <string name="game_services_project_id">000000000000</string>
+    <string name="leaderboard_high_score">CgkI_sakra_high_score</string>
+    <string name="leaderboard_best_wave">CgkI_sakra_best_wave</string>
+    <string name="achievement_first_parry">CgkI_sakra_first_parry</string>
+    <string name="achievement_neon_ronin">CgkI_sakra_neon_ronin</string>
+    <string name="achievement_syncopator">CgkI_sakra_syncopator</string>
+    <string name="achievement_apex_breaker">CgkI_sakra_apex_breaker</string>
+    <string name="achievement_combo_30">CgkI_sakra_combo_30</string>
+    <string name="achievement_codex_hunter">CgkI_sakra_codex_hunter</string>
+</resources>

@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SAKRA — Android Rhythm-Action Roguelite</title>
+  <meta name="description" content="Sakra is a native Android cyberpunk rhythm-action roguelite with a procedural stereo synthwave soundtrack and Google Play Games integration." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Main Menu Navigation -->
+  <header class="main-menu">
+    <nav class="menu-inner" aria-label="Main Menu">
+      <a href="index.html" class="brand">SAKRA</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mainMenuLinks" onclick="toggleMenu()">MENU</button>
+      <ul id="mainMenuLinks" class="menu-links">
+        <li><a href="#home" class="active">Main Menu</a></li>
+        <li><a href="#features">Combat &amp; Mods</a></li>
+        <li><a href="#soundtrack">Soundtrack</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="https://github.com/Lunar-Entertainment/sakra" target="_blank" rel="noopener noreferrer">GitHub Repo</a></li>
+        <li><a href="https://www.strombackfamily.com" class="ext-gold" target="_blank" rel="noopener noreferrer">www.strombackfamily.com</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <canvas id="beatCanvas" aria-hidden="true"></canvas>
+    <div class="hero-content">
+      <div class="pill mono">♫ NIGHTDRIVE // 105 BPM SYNTHWAVE // ANDROID</div>
+      <h1 class="hero-title">SAKRA</h1>
+      <p class="hero-subtitle">
+        A portrait-locked, edge-to-edge native Android rhythm-action roguelite built with Kotlin,
+        Jetpack Compose, Google Play Games v2, and a 44.1kHz stereo procedural synthwave engine.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/Lunar-Entertainment/sakra" target="_blank" rel="noopener noreferrer">View GitHub Repo</a>
+        <a class="btn btn-outline-magenta" href="privacy.html">Privacy Policy</a>
+        <a class="btn btn-outline-gold" href="https://www.strombackfamily.com" target="_blank" rel="noopener noreferrer">www.strombackfamily.com</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Combat & Telegraphs -->
+  <section id="features" class="container">
+    <div class="section-header">
+      <div class="section-tag mono">BEAT-LOCKED COMBAT SYSTEM</div>
+      <h2 class="section-title">Read the Telegraph. Break the Beat.</h2>
+    </div>
+
+    <div class="grid">
+      <article class="card cyan">
+        <h3 style="color: var(--cyan);">Cyan — Left Strike</h3>
+        <p>Telegraphed on the left lane with a left-panned synth chime. Counter with <strong>Dodge Right</strong> or swipe right on the beat.</p>
+      </article>
+      <article class="card magenta">
+        <h3 style="color: var(--magenta);">Magenta — Right Strike</h3>
+        <p>Telegraphed on the right lane with a right-panned synth sweep. Counter with <strong>Dodge Left</strong> or swipe left on impact.</p>
+      </article>
+      <article class="card gold">
+        <h3 style="color: var(--gold);">Gold — Heavy Center</h3>
+        <p>Power-chord warning bell. Tap <strong>Parry</strong> on the beat for a 40ms hit-stop, heavy counter damage, and +2 combo charge.</p>
+      </article>
+      <article class="card purple">
+        <h3 style="color: var(--purple);">Purple — Feint</h3>
+        <p>FM-warped fakeout telegraph. Hold steady and do not input early to earn a <strong>FEINT!</strong> bonus.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Archetypes & Roguelite Mods -->
+  <section class="container" style="padding-top: 0;">
+    <div class="section-header">
+      <div class="section-tag mono">ROGUELITE PROGRESSION</div>
+      <h2 class="section-title">5 Enemy Archetypes &amp; Between-Wave Upgrades</h2>
+    </div>
+
+    <div class="grid">
+      <article class="card cyan">
+        <h3>Stages &amp; Endless Overdrive</h3>
+        <p>Battle <strong>Metronome</strong> (105 BPM), <strong>Neon Ronin</strong> (118 BPM), <strong>Syncopator</strong> (126 BPM), <strong>Apex Pulse</strong> (136 BPM), and <strong>Endless Overdrive</strong> (+4 BPM per wave).</p>
+      </article>
+      <article class="card mint">
+        <h3>Modifier Draft &amp; Codex</h3>
+        <p>Draft upgrades between waves including <em>Shockwave Parry</em>, <em>Phantom Step</em>, <em>Tempo Overclock</em>, <em>Vampiric Rhythm</em>, <em>Wide Guard</em>, and <em>Glass Cannon</em>.</p>
+      </article>
+      <article class="card gold">
+        <h3>Play Games &amp; Calibration</h3>
+        <p>Includes Google Play Games Services v2 leaderboards and achievements, DataStore persistence, haptics, and an 8-tap beat latency calibrator.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Procedural Soundtrack -->
+  <section id="soundtrack" class="container" style="padding-top: 0;">
+    <div class="section-header">
+      <div class="section-tag mono">ZERO EXTERNAL AUDIO ASSETS</div>
+      <h2 class="section-title">6 Procedural Stereo Synthwave Tracks</h2>
+    </div>
+
+    <div class="grid">
+      <article class="card cyan">
+        <h3>NIGHTDRIVE (105 BPM)</h3>
+        <p>Main Menu outrun groove with warm sidechained chord pads, rolling octave bass, and stereo FM bell arpeggios.</p>
+      </article>
+      <article class="card magenta">
+        <h3>RONIN BLADE (118 BPM)</h3>
+        <p>F# Phrygian / Hirajoshi cyberpunk katana lead with galloping 16th-note Reese bass and gated snare.</p>
+      </article>
+      <article class="card purple">
+        <h3>GLITCH FUNK (126 BPM)</h3>
+        <p>Syncopated C minor electro-break drums, chord stabs, and dotted-8th stereo ping-pong delay.</p>
+      </article>
+      <article class="card gold">
+        <h3>APEX OVERDRIVE &amp; HYPERDRIVE</h3>
+        <p>High-octane darksynth &amp; trance tracks (136–144+ BPM) with combo-reactive lead and arpeggio layering.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Privacy Summary -->
+  <section id="privacy" class="container" style="padding-top: 0;">
+    <div class="policy-card">
+      <div class="section-tag mono">PRIVACY SUMMARY</div>
+      <h2 style="margin-top: 6px;">Respecting Player Privacy</h2>
+      <p>
+        <strong>Sakra</strong> stores high scores, unlocked stages, modifier discoveries, and audio calibration settings
+        locally on your device using Jetpack DataStore. Optional Google Play Games Services v2 sign-in is used only
+        for leaderboards and achievements. No ads, no third-party tracking SDKs, and no data selling.
+      </p>
+      <div class="cta-row" style="justify-content: flex-start; margin-top: 18px;">
+        <a class="btn btn-primary" href="privacy.html">Read Full Privacy Policy</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-copy">© 2026 Lunar Entertainment — Sakra (`com.lunar.sakra`)</div>
+      <div class="footer-links">
+        <a href="#home">Main Menu</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="https://github.com/Lunar-Entertainment/sakra" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+        <a href="https://www.strombackfamily.com" target="_blank" rel="noopener noreferrer">www.strombackfamily.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const links = document.getElementById('mainMenuLinks');
+      const btn = document.querySelector('.menu-toggle');
+      const open = links.classList.toggle('open');
+      btn.setAttribute('aria-expanded', String(open));
+    }
+
+    (function () {
+      const canvas = document.getElementById('beatCanvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      const bpm = 105;
+      const beatMs = 60000 / bpm;
+
+      function resize() {
+        canvas.width = canvas.clientWidth * window.devicePixelRatio;
+        canvas.height = canvas.clientHeight * window.devicePixelRatio;
+      }
+      window.addEventListener('resize', resize);
+      resize();
+
+      function draw(now) {
+        const w = canvas.width;
+        const h = canvas.height;
+        const beatPhase = (now % beatMs) / beatMs;
+        const pulse = Math.exp(-beatPhase * 4.5);
+
+        ctx.clearRect(0, 0, w, h);
+
+        const grad = ctx.createLinearGradient(0, 0, 0, h);
+        grad.addColorStop(0, '#04060e');
+        grad.addColorStop(0.55, '#0b1126');
+        grad.addColorStop(1, '#05070f');
+        ctx.fillStyle = grad;
+        ctx.fillRect(0, 0, w, h);
+
+        const horizonY = h * 0.48;
+        const vanishX = w * 0.5;
+        const gridAlpha = 0.12 + 0.16 * pulse;
+
+        ctx.lineWidth = 1.4 * window.devicePixelRatio;
+        ctx.strokeStyle = `rgba(0, 240, 255, ${gridAlpha})`;
+        for (let i = -10; i <= 10; i++) {
+          ctx.beginPath();
+          ctx.moveTo(vanishX + i * 24, horizonY);
+          ctx.lineTo(vanishX + i * (w * 0.14), h);
+          ctx.stroke();
+        }
+
+        ctx.strokeStyle = `rgba(255, 30, 138, ${gridAlpha})`;
+        for (let r = 0; r <= 8; r++) {
+          const t = ((r + beatPhase) / 8);
+          const y = horizonY + t * t * (h - horizonY);
+          ctx.beginPath();
+          ctx.moveTo(0, y);
+          ctx.lineTo(w, y);
+          ctx.stroke();
+        }
+
+        const ringCenterY = h * 0.42;
+        const maxR = Math.min(w, h) * 0.46;
+        for (let idx = 0; idx < 3; idx++) {
+          const p = (beatPhase + idx * 0.33) % 1;
+          const radius = 40 + p * maxR;
+          const alpha = (1 - p) * (0.25 + 0.25 * pulse);
+          ctx.strokeStyle = idx % 2 === 0
+            ? `rgba(0, 240, 255, ${alpha})`
+            : `rgba(255, 30, 138, ${alpha})`;
+          ctx.lineWidth = 2.2 * window.devicePixelRatio;
+          ctx.beginPath();
+          ctx.arc(vanishX, ringCenterY, radius, 0, Math.PI * 2);
+          ctx.stroke();
+        }
+
+        requestAnimationFrame(draw);
+      }
+      requestAnimationFrame(draw);
+    })();
+  </script>
+</body>
+</html>

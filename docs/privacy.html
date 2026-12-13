@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — SAKRA</title>
+  <meta name="description" content="Privacy Policy for Sakra (com.lunar.sakra) by Lunar Entertainment." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Main Menu Navigation -->
+  <header class="main-menu">
+    <nav class="menu-inner" aria-label="Main Menu">
+      <a href="index.html" class="brand">SAKRA</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mainMenuLinks" onclick="toggleMenu()">MENU</button>
+      <ul id="mainMenuLinks" class="menu-links">
+        <li><a href="index.html">Main Menu</a></li>
+        <li><a href="index.html#features">Combat &amp; Mods</a></li>
+        <li><a href="index.html#soundtrack">Soundtrack</a></li>
+        <li><a href="privacy.html" class="active">Privacy Policy</a></li>
+        <li><a href="https://github.com/Lunar-Entertainment/sakra" target="_blank" rel="noopener noreferrer">GitHub Repo</a></li>
+        <li><a href="https://www.strombackfamily.com" class="ext-gold" target="_blank" rel="noopener noreferrer">www.strombackfamily.com</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="section-header">
+      <div class="section-tag mono">EFFECTIVE DATE: DECEMBER 13, 2026</div>
+      <h1 class="section-title">Privacy Policy for Sakra</h1>
+    </div>
+
+    <div class="policy-card">
+      <p>
+        This Privacy Policy explains how <strong>Lunar Entertainment</strong> ("we", "our", or "us") handles
+        information in the Android game <strong>Sakra</strong> (package ID <span class="mono">com.lunar.sakra</span>).
+      </p>
+
+      <h2>1. Data Stored Locally on Your Device</h2>
+      <p>
+        Sakra stores your gameplay progress and preferences strictly on your device using Android Jetpack DataStore:
+      </p>
+      <ul>
+        <li>High scores, highest wave reached, unlocked stages, and discovered modifiers</li>
+        <li>Audio/visual latency calibration offset, volume sliders, haptics preference, and control mode</li>
+      </ul>
+      <p>This local data never leaves your device unless you opt into Google Play Games Services.</p>
+
+      <h2>2. Google Play Games Services v2 (Optional)</h2>
+      <p>
+        If Google Play Games Services is enabled and you sign in, Sakra uses Google Play Games APIs to display your
+        Play Games player name, submit scores to leaderboards, and unlock achievements. Data processed by Google Play
+        Games Services is governed by the
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
+      </p>
+
+      <h2>3. Device Permissions</h2>
+      <ul>
+        <li><strong>VIBRATE:</strong> Used solely to provide optional haptic feedback during gameplay and menu taps.</li>
+        <li><strong>INTERNET:</strong> Used solely for optional Google Play Games Services v2 sign-in, leaderboards, and achievements.</li>
+      </ul>
+
+      <h2>4. Third-Party Tracking &amp; Advertising</h2>
+      <p>
+        Sakra contains <strong>no advertisements</strong>, <strong>no third-party analytics SDKs</strong>, and we do
+        <strong>not</strong> sell, rent, or trade user data.
+      </p>
+
+      <h2>5. Data Deletion</h2>
+      <p>
+        You can delete all locally stored Sakra game data at any time by clearing the app's storage in Android Settings
+        or uninstalling the application.
+      </p>
+
+      <h2>6. Contact &amp; Links</h2>
+      <p>
+        For questions about this Privacy Policy or Sakra, reach out via:
+      </p>
+      <ul>
+        <li>Email: <a href="mailto:lunar.entertainment.studio@gmail.com">lunar.entertainment.studio@gmail.com</a></li>
+        <li>Website: <a href="https://www.strombackfamily.com" target="_blank" rel="noopener noreferrer">https://www.strombackfamily.com</a></li>
+        <li>Source Repository: <a href="https://github.com/Lunar-Entertainment/sakra" target="_blank" rel="noopener noreferrer">https://github.com/Lunar-Entertainment/sakra</a></li>
+      </ul>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-copy">© 2026 Lunar Entertainment — Sakra (`com.lunar.sakra`)</div>
+      <div class="footer-links">
+        <a href="index.html">Main Menu</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="https://github.com/Lunar-Entertainment/sakra" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+        <a href="https://www.strombackfamily.com" target="_blank" rel="noopener noreferrer">www.strombackfamily.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const links = document.getElementById('mainMenuLinks');
+      const btn = document.querySelector('.menu-toggle');
+      const open = links.classList.toggle('open');
+      btn.setAttribute('aria-expanded', String(open));
+    }
+  </script>
+</body>
+</html>
